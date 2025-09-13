@@ -1,0 +1,96 @@
+# -----------------------------
+# Python bytecode / caches
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# -----------------------------
+# Build / dist
+# -----------------------------
+build/
+dist/
+wheels/
+.eggs/
+
+# -----------------------------
+# Jupyter / notebooks
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoint
+
+# -----------------------------
+# Testing / tooling caches
+# -----------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+pytestdebug.log
+
+# -----------------------------
+# Logs & outputs
+# -----------------------------
+logs/
+*.log
+reports/
+
+# -----------------------------
+# Model artifacts
+# -----------------------------
+models/
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.pt
+*.onnx
+
+# -----------------------------
+# Data (keep folder, ignore files)
+# -----------------------------
+Data/
+!Data/.gitkeep
+
+# -----------------------------
+# IDE / Editor
+# -----------------------------
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# -----------------------------
+# OS junk
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------
+# Credentials (just in case)
+# -----------------------------
+kaggle.json
+*.env
+.env.*
